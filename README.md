@@ -1,2 +1,4 @@
 # Basic-C-Library
-Chiller ahh C library
+Basic C library to make life easier.
+
+Version 0.01 - Linked lists added
